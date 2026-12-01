@@ -1,0 +1,6 @@
+打开你的蓝色星原游戏安装目录
+一般在游戏所在盘符：AzurPromilia\AzurPromilia_Game
+
+然后把反虚化文件里的AzurPromilia_Data文件夹，直接粘贴替换到此目录下的同名文件
+
+然后启动游戏即可生效
